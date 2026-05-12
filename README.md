@@ -22,21 +22,23 @@ This project is a C++ Worker Management System using:
 1. Add Worker
 2. View Workers
 3. Search Worker
-4. Update Worker
-5. Delete Worker
-6. Manage Attendance
-7. Manage Salary
-8. View Reports
-9. Logout
+4. Sort worker
+5. Update Worker
+6. Delete Worker
+7. Manage Attendance
+8. Manage Salary
+9. View Reports
+0. Logout
 
 ### Manager Dashboard
 1. View Workers
 2. Search Worker
-3. Mark Attendance
-4. Assign Task
-5. View Tasks
-6. View Reports
-7. Logout
+3. Sort Worker
+4. Mark Attendance
+5. Assign Task
+6. View Tasks
+7. View Reports
+8. Logout
 
 ### Worker Dashboard
 1. View My Profile
